@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/sync-github.js",
-  "generatedAt": "2026-12-22T00:54:59.050Z",
+  "generatedAt": "2026-12-22T14:27:09.712Z",
   "repos": [
     {
       "slug": "terranova",
@@ -183,7 +183,7 @@
       "pushedAt": "2026-12-21",
       "defaultBranch": "main",
       "stars": 160,
-      "forks": 29,
+      "forks": 30,
       "latestRelease": {
         "tag": "v0.6.9.2",
         "name": "Folio 0.6.9.2",
