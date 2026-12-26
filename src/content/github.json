@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/sync-github.js",
-  "generatedAt": "2026-12-25T14:08:50.253Z",
+  "generatedAt": "2026-12-26T13:33:45.255Z",
   "repos": [
     {
       "slug": "terranova",
@@ -184,18 +184,25 @@
         }
       ],
       "createdAt": "2026-09-15",
-      "pushedAt": "2026-12-25",
+      "pushedAt": "2026-12-26",
       "defaultBranch": "main",
-      "stars": 165,
+      "stars": 169,
       "forks": 29,
       "latestRelease": {
-        "tag": "v0.6.9.2",
-        "name": "Folio 0.6.9.2",
-        "date": "2026-11-19",
+        "tag": "v0.7.0",
+        "name": "Folio 0.7.0",
+        "date": "2026-12-26",
         "prerelease": false,
-        "url": "https://github.com/McCal-Codes/folio/releases/tag/v0.6.9.2"
+        "url": "https://github.com/McCal-Codes/folio/releases/tag/v0.7.0"
       },
       "releases": [
+        {
+          "tag": "v0.7.0",
+          "name": "Folio 0.7.0",
+          "date": "2026-12-26",
+          "prerelease": false,
+          "url": "https://github.com/McCal-Codes/folio/releases/tag/v0.7.0"
+        },
         {
           "tag": "v0.6.9.2",
           "name": "Folio 0.6.9.2",
